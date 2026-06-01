@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salud360 - Contacto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">Salud360</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="especialidades.html">Especialidades</a></li>
+                        <li class="nav-item"><a class="nav-link" href="agendar-cita.html">Agendar cita</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container my-5">
+            <h1 class="titulo-seccion text-center mb-4">Contáctanos</h1>
+
+            <div class="row">
+
+                <!-- Columna 1: datos de contacto -->
+                <article class="col-md-6 mb-4">
+                    <h2 class="h5">Información de la sede</h2>
+                    <p><strong>Dirección:</strong> Calle 50 # 40-30, Medellín</p>
+                    <p><strong>Teléfono:</strong> (604) 123 4567</p>
+                    <p><strong>Correo:</strong> contacto@salud360.com</p>
+                    <p><strong>Horario:</strong> Lunes a sábado, 7:00 am - 7:00 pm</p>
+                </article>
+
+                <!-- Columna 2: formulario corto de contacto -->
+                <article class="col-md-6 mb-4">
+                    <h2 class="h5">Escríbenos</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="nombre-c" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="nombre-c" name="nombre-c" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="correo-c" class="form-label">Correo</label>
+                            <input type="email" class="form-control" id="correo-c" name="correo-c" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensaje-c" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje-c" name="mensaje-c" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                    </form>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p class="mb-1">Estudiante: Edisson Arnessen Toro</p>
+        <p class="mb-1">Año: 2026 &nbsp;|&nbsp; Curso: Introducción a la Programación</p>
+        <p class="mb-0">Proyecto Integrador Salud360 - Semestre 1 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
