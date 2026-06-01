@@ -1,0 +1,87 @@
+/* ============================================
+   Salud360 - Hoja de estilos propia
+   Cada bloque demuestra un requisito del proyecto
+   ============================================ */
+
+/* ---- Tipografía y base del sitio ---- */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #333;
+}
+
+/* ============================================
+   DISPLAY
+   El hero usa flexbox para centrar su contenido
+   ============================================ */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 320px;
+    background-color: #0d6efd;
+}
+
+/* ============================================
+   POSITION
+   La barra de navegación queda fija arriba al hacer scroll
+   ============================================ */
+header .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* ============================================
+   PSEUDOELEMENTOS (::before y ::after)
+   Decoramos los títulos de sección
+   ============================================ */
+.titulo-seccion::before {
+    content: "+ ";
+    color: #198754;
+}
+
+.titulo-seccion::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #0d6efd;
+    margin: 8px auto 0 auto;
+}
+
+/* ============================================
+   PSEUDOCLASES (:hover y :focus)
+   Animación al pasar el mouse sobre las cards
+   y resaltado al enfocar un campo del formulario
+   ============================================ */
+.card:hover {
+    transform: translateY(-6px);
+    transition: transform 0.3s ease;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #198754;
+    box-shadow: 0 0 5px rgba(25, 135, 84, 0.5);
+}
+
+/* ---- Ancho máximo del formulario de cita ---- */
+.formulario-cita {
+    max-width: 500px;
+}
+
+/* ============================================
+   @MEDIA QUERY (diseño responsivo)
+   En pantallas pequeñas el hero reduce su altura
+   y el texto se ajusta
+   ============================================ */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 220px;
+    }
+
+    .titulo-seccion {
+        font-size: 1.6rem;
+    }
+}
